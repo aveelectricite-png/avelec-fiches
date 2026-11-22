@@ -1,0 +1,8 @@
+{"kicker":"Sécurité","title":"Le *différentiel* : 300 mA et 30 mA","intro":"Il surveille les fuites de courant et coupe avant l'accident.",
+"items":[
+{"t":"300 mA en tête du tableau","d":"Il protège toute l'installation, notamment contre les risques d'incendie."},
+{"t":"30 mA pour les pièces humides","d":"Salle de bain, lessive... : plus sensible, il protège les personnes."},
+{"t":"Le bouton « T » ou « Test »","d":"Appuyez-y : le différentiel doit couper. Faites-le régulièrement."},
+{"t":"Il ne coupe pas ?","d":"Il est peut-être défectueux : faites-le vérifier sans attendre."}],
+"cta":"Un doute sur votre différentiel ? Je viens le contrôler chez vous.",
+"tags":["Différentiel","Bouton test","RGIE","Sécurité"]}
