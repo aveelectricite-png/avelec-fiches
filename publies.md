@@ -17,4 +17,4 @@
 | 2026-11-16 (publié) | 5 signes que votre tableau électrique est à remplacer | fiches/2026-11/tableau-a-remplacer.png |
 | 2026-11-19 10:00 (publié) | Vieille installation : les points qui posent problème au contrôle | fiches/2026-11/vieille-installation.png |
 | 2026-11-22 (publié) | Différentiel 300 mA / 30 mA | fiches/2026-11/differentiel.png |
-| 2026-11-26 10:00 (programmé) | Vente d'une maison : le contrôle électrique | fiches/2026-11/vente-maison.png |
+| 2026-11-26 10:00 (publié) | Vente d'une maison : le contrôle électrique | fiches/2026-11/vente-maison.png |
