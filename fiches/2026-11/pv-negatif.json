@@ -1,8 +1,30 @@
-{"kicker":"Bon à savoir","title":"PV de contrôle *négatif* : que faire ?","intro":"Pas de panique : c'est fréquent, et ça se règle.",
-"items":[
-{"t":"Lisez bien le PV","d":"Il liste chaque infraction constatée et le délai pour y remédier."},
-{"t":"Faites réaliser les travaux","d":"Un électricien met en conformité les points relevés, ni plus ni moins."},
-{"t":"Respectez le délai","d":"Il est fixé par le RGIE et indiqué sur le PV : ne le laissez pas filer."},
-{"t":"Demandez la contre-visite","d":"L'organisme agréé revient vérifier et délivre un PV positif."}],
-"cta":"Un PV négatif ? Envoyez-le-moi en photo, je vous dis ce qu'il faut faire.",
-"tags":["PV de contrôle","RGIE","Mise en conformité","Contre-visite"]}
+{
+ "kicker": "Bon à savoir",
+ "title": "PV de contrôle *négatif* : que faire ?",
+ "intro": "Pas de panique : c'est fréquent, et ça se règle.",
+ "items": [
+  {
+   "t": "Lisez bien le PV",
+   "d": "Il liste chaque infraction constatée et le délai pour y remédier."
+  },
+  {
+   "t": "Faites réaliser les travaux",
+   "d": "Un électricien met en conformité les points relevés, ni plus ni moins."
+  },
+  {
+   "t": "Respectez le délai",
+   "d": "Il est fixé par le RGIE et indiqué sur le PV : ne le laissez pas filer."
+  },
+  {
+   "t": "Je m'occupe de la contre-visite",
+   "d": "Je fais repasser l'organisme agréé, qui vérifie les travaux réalisés."
+  }
+ ],
+ "cta": "Un PV négatif ? Envoyez-le-moi en photo, je vous dis ce qu'il faut faire.",
+ "tags": [
+  "PV de contrôle",
+  "RGIE",
+  "Mise en conformité",
+  "Contre-visite"
+ ]
+}
