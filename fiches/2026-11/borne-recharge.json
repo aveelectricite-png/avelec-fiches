@@ -1,0 +1,8 @@
+{"kicker":"Conseil","title":"Borne de recharge : *5 questions* à se poser","intro":"Avant d'installer une borne à la maison, faites le point :",
+"items":[
+{"t":"Mon raccordement suffit-il ?","d":"Monophasé ou triphasé, calibre du compteur : ça fixe la puissance possible."},
+{"t":"Mon tableau est-il prêt ?","d":"Il faut de la place pour un circuit dédié et une protection adaptée."},
+{"t":"Où sera la borne ?","d":"La distance jusqu'au tableau détermine le câble et le passage à prévoir."},
+{"t":"Quelle puissance choisir ?","d":"Inutile de surdimensionner : elle dépend de votre voiture et de vos trajets."},
+{"t":"Borne intelligente ?","d":"Elle peut gérer la charge pour ne pas faire sauter le compteur."}],
+"cta":"Un projet de borne ? Je passe vérifier votre installation avant l'achat."}
