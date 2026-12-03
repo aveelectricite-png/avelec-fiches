@@ -19,4 +19,4 @@
 | 2026-11-22 (publié) | Différentiel 300 mA / 30 mA | fiches/2026-11/differentiel.png |
 | 2026-11-26 10:00 (publié) | Vente d'une maison : le contrôle électrique | fiches/2026-11/vente-maison.png |
 | 2026-11-29 (publié) | PV de contrôle négatif : que faire | fiches/2026-11/pv-negatif.png |
-| 2026-12-03 10:00 (programmé) | Borne de recharge : 5 questions à se poser | fiches/2026-11/borne-recharge.png |
+| 2026-12-03 10:00 (publié) | Borne de recharge : 5 questions à se poser | fiches/2026-11/borne-recharge.png |
