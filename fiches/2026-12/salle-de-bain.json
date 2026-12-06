@@ -1,0 +1,8 @@
+{"kicker":"Sécurité","title":"Salle de bain : *les volumes* à respecter","intro":"Autour de la baignoire et de la douche, l'eau impose des zones de sécurité.",
+"items":[
+{"t":"Volume 0 : dans la baignoire","d":"Seul du matériel très basse tension, prévu pour l'eau, y est admis."},
+{"t":"Volume 1 : juste au-dessus","d":"Ni prise ni interrupteur : seulement des appareils conçus pour cet endroit."},
+{"t":"Volume 2 : la zone autour","d":"Toujours pas de prise ; luminaires avec un indice IP adapté aux projections."},
+{"t":"Les prises : plus loin","d":"Placez-les hors des zones d'eau, avec terre, jamais au-dessus de la baignoire."},
+{"t":"Différentiel 30 mA","d":"Les circuits de la salle de bain doivent être protégés par un 30 mA."}],
+"cta":"Vous rénovez votre salle de bain ? Je vous dis où placer prises et éclairage."}
