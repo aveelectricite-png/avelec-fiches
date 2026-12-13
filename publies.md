@@ -20,3 +20,5 @@
 | 2026-11-26 10:00 (publié) | Vente d'une maison : le contrôle électrique | fiches/2026-11/vente-maison.png |
 | 2026-11-29 (publié) | PV de contrôle négatif : que faire | fiches/2026-11/pv-negatif.png |
 | 2026-12-03 10:00 (publié) | Borne de recharge : 5 questions à se poser | fiches/2026-11/borne-recharge.png |
+| 2026-12-13 (publié) | Panne de courant : les bons réflexes | fiches/2026-12/panne-courant.png |
+| 2026-12-17 10:00 (programmé) | Éclairage LED : bien choisir | fiches/2026-12/eclairage-led.png |
