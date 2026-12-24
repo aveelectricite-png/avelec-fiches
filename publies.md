@@ -23,4 +23,4 @@
 | 2026-12-13 (publié) | Panne de courant : les bons réflexes | fiches/2026-12/panne-courant.png |
 | 2026-12-17 10:00 (publié) | Éclairage LED : bien choisir | fiches/2026-12/eclairage-led.png |
 | 2026-12-20 (publié) | La mise à la terre : pourquoi c'est vital | fiches/2026-12/mise-a-la-terre.png |
-| 2026-12-24 10:00 (programmé) | Rénovation : l'électricien avant le plâtre | fiches/2026-12/renovation-plafonnage.png |
+| 2026-12-24 10:00 (publié) | Rénovation : l'électricien avant le plâtre | fiches/2026-12/renovation-plafonnage.png |
