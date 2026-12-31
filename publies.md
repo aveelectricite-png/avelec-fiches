@@ -25,4 +25,4 @@
 | 2026-12-20 (publié) | La mise à la terre : pourquoi c'est vital | fiches/2026-12/mise-a-la-terre.png |
 | 2026-12-24 10:00 (publié) | Rénovation : l'électricien avant le plâtre | fiches/2026-12/renovation-plafonnage.png |
 | 2026-12-27 (publié) | Domotique simple : volets, éclairage, scénarios | fiches/2026-12/domotique-simple.png |
-| 2026-12-31 10:00 (programmé) | Détecteurs de fumée : où les placer | fiches/2026-12/detecteurs-fumee.png |
+| 2026-12-31 10:00 (publié) | Détecteurs de fumée : où les placer | fiches/2026-12/detecteurs-fumee.png |
